@@ -2,15 +2,6 @@
   "version": 2,
   "items": [
     {
-      "id": "nature",
-      "name_ar": "طبيعة جميلة",
-      "name_en": "Beautiful nature",
-      "video": "nature.mp4",
-      "thumb": "nature.jpg",
-      "size": 10133441,
-      "seconds": 20
-    },
-    {
       "id": "sky-timelapse",
       "name_ar": "سماء متحركة",
       "name_en": "Sky timelapse",
