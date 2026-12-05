@@ -2,6 +2,46 @@
   "version": 2,
   "items": [
     {
+      "id": "campfire",
+      "name_ar": "نار المخيم",
+      "name_en": "Campfire",
+      "video": "campfire.mp4",
+      "thumb": "campfire.jpg",
+      "size": 30037995,
+      "seconds": 35,
+      "sound": true
+    },
+    {
+      "id": "ocean",
+      "name_ar": "المحيط",
+      "name_en": "Ocean",
+      "video": "ocean.mp4",
+      "thumb": "ocean.jpg",
+      "size": 35143338,
+      "seconds": 30,
+      "sound": true
+    },
+    {
+      "id": "snowy-fireplace",
+      "name_ar": "مدفأة الغابة الثلجية",
+      "name_en": "Snowy forest fireplace",
+      "video": "snowy-fireplace.mp4",
+      "thumb": "snowy-fireplace.jpg",
+      "size": 30935763,
+      "seconds": 40,
+      "sound": true
+    },
+    {
+      "id": "beach-resort",
+      "name_ar": "منتجع على الشاطئ",
+      "name_en": "Beachfront resort",
+      "video": "beach-resort.mp4",
+      "thumb": "beach-resort.jpg",
+      "size": 21404710,
+      "seconds": 35,
+      "sound": true
+    },
+    {
       "id": "sky-timelapse",
       "name_ar": "سماء متحركة",
       "name_en": "Sky timelapse",
