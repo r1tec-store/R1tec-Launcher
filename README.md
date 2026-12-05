@@ -33,7 +33,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 
 1. Download [`R1tec-Launcher.apk`](https://github.com/r1tec-store/R1tec-Launcher/releases/latest/download/R1tec-Launcher.apk) (always the latest version).
 2. Install it on the TV, for example with a file manager, *Downloader*, or `adb install R1tec-Launcher.apk`.
-3. Open R1tec Launcher. On first launch it asks to become the default Home app; confirm once.
+3. Open R1tec Launcher. On first launch the **Make R1tec your home screen** window opens: press **Set now** to make R1tec the default Home app (see *Remote and Home* below).
    Installing from a PC? `install-on-tv.bat <TV_IP>` installs the app and sets it as Home automatically.
 
 **Requirements:** Android TV / Google TV, Android 8.0 (API 26) or newer.
@@ -42,12 +42,22 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 
 #### Home screen
 - Large clock with the weekday and both the **Hijri and Gregorian** dates.
-- **Animated living sky** (sun, moon, stars and drifting clouds that follow the time of day), a daily wallpaper, or **live video wallpapers** (fire, snow, …) that you preview and download from inside the launcher. They are not bundled in the APK, so it stays small.
-- **Favorites row** for your most-used apps, plus a full **Applications** grid.
-- **Move apps between Favorites and Applications:** hold OK on an app → *Move app*, then **Up/Down** carries it between the two rows and the arrows place it; OK saves.
+- **Animated living sky** (sun, moon, stars and drifting clouds that follow the time of day), or **live video wallpapers** (see *Live wallpapers* below).
+- **Favorites row** of exactly **5 apps**, plus an **Applications** grid with **every installed app**, including phone apps that are not made for TV.
+- **Change a favorite:** hold OK on an app → *Move to favorites*; it replaces the last favorite, so the row always stays at 5. *Move app* reorders apps and carries them between the two rows (**Up/Down** between rows, arrows to place, OK to save).
 - Focused apps get a **gold ring** and zoom in, in both rows.
-- Top bar with quick actions: settings, Wi-Fi, input source and app update.
-- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces.
+- Top bar with quick actions: settings, Wi-Fi, **sources** (HDMI 1, 2, 3 listed first, then AV and the other inputs) and app update.
+- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces. Starts in about 2 seconds.
+
+#### Idle screen
+- After **15 seconds** without a button press, the apps and widgets fade out and only the **clock, date and wallpaper** stay, like a screensaver on the home screen. Any button brings everything back (that first press only wakes the screen).
+- Choose the delay (15 s, 30 s, 1 min or 5 min) and what stays visible (clock and date, clock only, date only, or nothing) in Settings → Appearance.
+
+#### Live wallpapers
+- Video wallpapers such as Campfire, Ocean, Snowy forest fireplace, Beachfront resort, Winter cave and Red sky. They are **not bundled in the APK** (it stays small): the launcher lists them from this repository and downloads one only when you ask.
+- Settings → Appearance → Wallpaper shows a picture of each one with **Download / Apply / Delete** under it; the two built-in wallpapers (Dynamic sky, Daily) have **Apply**.
+- **Daily** plays one of the live wallpapers you downloaded, a different one each day (only downloaded ones). With none downloaded it shows a daily artwork.
+- **Sound:** wallpapers that have sound play it **quietly on the idle screen and the screensaver only**; the home screen with your apps stays silent. Choose Off / Low / Medium / High in Settings → Appearance → *Live wallpaper sound*.
 
 ![Apps](docs/screenshots/02-apps.jpg)
 
@@ -88,12 +98,12 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 
 #### Settings
 - **General:** default Home screen, home setup guide, quick settings, screensaver, Backup / Restore of settings.
-- **Appearance:** wallpaper (dynamic sky, daily collection, or downloadable live wallpapers with preview, Download and Apply), container opacity, corner radius, reset.
+- **Appearance:** wallpaper (Dynamic sky, Daily, or downloadable live wallpapers with Download / Apply / Delete), hide apps and widgets when idle (15 s / 30 s / 1 min / 5 min), what is shown when idle and on the screensaver (clock and date / clock only / date only / nothing), live wallpaper sound (Off / Low / Medium / High), theme, container opacity, corner radius, reset.
 - **Language and time:** Arabic or English, 12/24-hour clock, and **Internet time** (on by default): the clock, date, prayer times and match times follow the time zone of your internet connection instead of the TV's clock setting. Turn it off to use the device clock.
-- **Applications:** organize favorites, rename, hide or restore apps, uninstall.
+- **Applications:** hidden apps (show them again) and the device's app manager.
 - **Remote and Home:** **Set as default (once)** makes R1tec the default Home app with no PC and no launcher-manager app (it uses the TV's own debugging once; turn on USB debugging in Developer options first). It stays the default after a reboot and on the Home button, and the TV's launcher comes back by itself if you uninstall R1tec. Optional **Home redirect** (Accessibility, off by default) for Google TV devices where Home always opens the system launcher.
 - **Widgets:** one-click On/Off switch for each widget (weather, prayer, matches) independently, plus each widget's own settings.
-- **Screensaver** (Android "Daydream") with the animated sky.
+- **Screensaver** (Android "Daydream", shown as *R1tec — شاشة التوقف*): no widgets, only the clock and/or date (same choice as the idle screen), over your live wallpaper with its sound, or over the animated sky.
 - **Backup / Restore:** back up and restore all launcher and widget settings.
 
 | Quick menu | General | Widgets |
@@ -119,7 +129,8 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - Matches: [365Scores](https://www.365scores.com)
 - Weather: [Open-Meteo](https://open-meteo.com)
 - Prayer calendar: [Aladhan](https://aladhan.com) and on-device calculation
-- Wallpapers: Unsplash (NEOM, Hala AlGhanim)
+- Daily artwork: Unsplash (NEOM, Hala AlGhanim)
+- Live wallpapers: downloaded from the [`wallpapers`](wallpapers) folder of this repository
 - Internet time zone: [time.now](https://time.now) (current offset), with [ipwho.is](https://ipwho.is) or [ipapi.co](https://ipapi.co) as fallback
 
 R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
@@ -136,7 +147,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 
 1. حمّل الملف [`R1tec-Launcher.apk`](https://github.com/r1tec-store/R1tec-Launcher/releases/latest/download/R1tec-Launcher.apk) (دائماً آخر إصدار).
 2. ثبّته على التلفاز، مثلاً عبر مدير الملفات أو تطبيق *Downloader*، أو بالأمر `adb install R1tec-Launcher.apk`.
-3. افتح R1tec Launcher. عند أول تشغيل يطلب أن يصبح الشاشة الرئيسية الافتراضية، فوافق مرة واحدة.
+3. افتح R1tec Launcher. عند أول تشغيل تظهر نافذة **اجعل R1tec شاشتك الرئيسية**: اضغط **تعيين الآن** ليصبح R1tec الشاشة الرئيسية الافتراضية (انظر *الريموت وHome* أدناه).
    للتثبيت من الحاسوب: الأمر `install-on-tv.bat <IP_التلفاز>` يثبّت التطبيق ويجعله الشاشة الرئيسية تلقائياً.
 
 **المتطلبات:** Android TV أو Google TV، بنظام Android 8.0 (API 26) أو أحدث.
@@ -145,12 +156,22 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 
 #### الشاشة الرئيسية
 - ساعة كبيرة مع اليوم والتاريخ **الهجري والميلادي**.
-- **سماء حيّة متحركة** (شمس وقمر ونجوم وسحب تتغير حسب الوقت)، أو خلفية تتبدّل يومياً، أو **خلفيات فيديو متحركة** (نار، ثلج، …) تعاينها وتحمّلها من داخل اللانشر، وهي غير مدمجة في التطبيق فيبقى حجمه صغيراً.
-- **صف المفضلة** لأكثر التطبيقات استعمالاً، وشبكة **كل التطبيقات**.
-- **نقل التطبيقات بين المفضلة والتطبيقات:** اضغط مطولاً على OK فوق تطبيق ← *نقل التطبيق*، ثم **أعلى/أسفل** للانتقال بين الصفين والأسهم لتحديد المكان، وOK للحفظ.
+- **سماء حيّة متحركة** (شمس وقمر ونجوم وسحب تتغير حسب الوقت)، أو **خلفيات فيديو متحركة** (انظر *الخلفيات المتحركة* أدناه).
+- **صف المفضلة** بـ**5 تطبيقات** بالضبط، وشبكة **التطبيقات** بـ**كل التطبيقات المثبتة**، بما فيها تطبيقات الهاتف غير المخصّصة للتلفاز.
+- **تغيير تطبيق في المفضلة:** اضغط مطولاً على OK فوق تطبيق ← *نقل إلى المفضلة*؛ يحلّ محل آخر تطبيق في المفضلة فيبقى الصف دائماً 5. و*نقل التطبيق* لإعادة الترتيب والنقل بين الصفين (**أعلى/أسفل** بين الصفين، والأسهم لتحديد المكان، وOK للحفظ).
 - التطبيق المحدد يظهر بـ**إطار ذهبي** ويتكبّر، في الصفين معاً.
-- شريط علوي للوصول السريع: الإعدادات، والواي فاي، ومصدر الإدخال، وتحديث التطبيق.
-- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**.
+- شريط علوي للوصول السريع: الإعدادات، والواي فاي، و**المصادر** (HDMI 1 و2 و3 أولاً، ثم AV وباقي المصادر)، وتحديث التطبيق.
+- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. يقلع في حوالي ثانيتين.
+
+#### شاشة الخمول
+- بعد **15 ثانية** بدون ضغط أي زر، تختفي التطبيقات والويدجات وتبقى **الساعة والتاريخ والخلفية** فقط، كشاشة توقف على الواجهة الرئيسية. أي زر يعيد كل شيء (الضغطة الأولى توقظ الشاشة فقط).
+- اختر المدة (15 ثانية، 30 ثانية، دقيقة أو 5 دقائق) وما يبقى ظاهراً (الساعة والتاريخ، الساعة فقط، التاريخ فقط، أو لا شيء) من الإعدادات ← المظهر.
+
+#### الخلفيات المتحركة
+- خلفيات فيديو مثل نار المخيم، والمحيط، ومدفأة الغابة الثلجية، ومنتجع على الشاطئ، والكهف الشتوي، والسماء الحمراء. وهي **غير مدمجة في التطبيق** (فيبقى حجمه صغيراً): يعرضها اللانشر من هذا المستودع ولا يحمّل أي واحدة إلا عند طلبك.
+- الإعدادات ← المظهر ← الخلفية تعرض صورة كل خلفية مع أزرار **تحميل / تطبيق / حذف** تحتها، وللخلفيتين المدمجتين (السماء الديناميكية، التبديل اليومي) زر **تطبيق**.
+- **التبديل اليومي** يعرض إحدى الخلفيات المتحركة التي حمّلتها، واحدة مختلفة كل يوم (المحمّلة فقط). وإن لم تحمّل أي خلفية يعرض لوحة يومية.
+- **الصوت:** الخلفيات التي تحتوي على صوت تُشغّله **بصوت خافت في شاشة الخمول وشاشة التوقف فقط**، والواجهة الرئيسية مع التطبيقات تبقى صامتة. اختر إيقاف / منخفض / متوسط / مرتفع من الإعدادات ← المظهر ← *صوت الخلفية المتحركة*.
 
 #### ويدجت مباريات اليوم
 - قائمة حيّة بمباريات اليوم من **365Scores**: النتيجة، والدقيقة، والشوط، والجولة، والبطولة.
@@ -179,12 +200,12 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 
 #### الإعدادات
 - **عام:** الشاشة الرئيسية الافتراضية، ودليل الإعداد، والإعدادات السريعة، وشاشة التوقف، والنسخ الاحتياطي / الاستعادة.
-- **المظهر:** الخلفية (السماء الديناميكية، أو التبديل اليومي، أو خلفيات متحركة قابلة للتحميل مع معاينة وزر تحميل وزر تطبيق)، وشفافية الحاويات، وانحناء الزوايا، وإعادة الضبط.
+- **المظهر:** الخلفية (السماء الديناميكية، أو التبديل اليومي، أو خلفيات متحركة قابلة للتحميل مع تحميل / تطبيق / حذف)، وإخفاء التطبيقات والويدجات عند الخمول (15 ث / 30 ث / دقيقة / 5 دقائق)، وما يظهر أثناء الخمول وفي شاشة التوقف (الساعة والتاريخ / الساعة فقط / التاريخ فقط / لا شيء)، وصوت الخلفية المتحركة (إيقاف / منخفض / متوسط / مرتفع)، والثيم، وشفافية الحاويات، وانحناء الزوايا، وإعادة الضبط.
 - **اللغة والتوقيت:** العربية أو الإنجليزية، ونظام 12 أو 24 ساعة، و**وقت الإنترنت** (مفعّل افتراضياً): الساعة والتاريخ وأوقات الصلاة ومواعيد المباريات تتبع المنطقة الزمنية لاتصال الإنترنت بدلاً من إعداد ساعة التلفاز. عطّله لاستعمال ساعة الجهاز.
-- **التطبيقات:** ترتيب المفضلة، وإعادة التسمية، وإخفاء التطبيقات أو استرجاعها، والحذف.
+- **التطبيقات:** التطبيقات المخفية (إعادة إظهارها) وإدارة تطبيقات الجهاز.
 - **الريموت وHome:** **تعيين كلانشر افتراضي (مرة واحدة)** يجعل R1tec الشاشة الرئيسية الافتراضية دون كمبيوتر ودون تطبيق Launcher Manager (يستخدم تصحيح الأخطاء في التلفاز مرة واحدة؛ فعّل «تصحيح أخطاء USB» من خيارات المطوّر أولاً). يبقى افتراضياً بعد إعادة التشغيل وعند زر Home، ويعود لانشر التلفاز تلقائياً عند حذف R1tec. و**تحويل زر Home** الاختياري (إمكانية الوصول، غير مفعّل افتراضياً) لأجهزة Google TV التي يفتح فيها زر Home لانشر النظام دائماً.
 - **الويدجات:** مفتاح تفعيل/تعطيل بضغطة واحدة لكل ويدجت على حدة (الطقس، الصلاة، المباريات)، ولكل منها إعداداته.
-- **شاشة التوقف** (Daydream) بالسماء المتحركة.
+- **شاشة التوقف** (Daydream، تظهر باسم *R1tec — شاشة التوقف*): بدون ويدجات، الساعة و/أو التاريخ فقط (نفس اختيار شاشة الخمول)، فوق خلفيتك المتحركة مع صوتها، أو فوق السماء المتحركة.
 - **النسخ الاحتياطي / الاستعادة:** حفظ واستعادة كل إعدادات اللانشر والويدجات.
 
 ### الأذونات
@@ -202,7 +223,8 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - المباريات: [365Scores](https://www.365scores.com)
 - الطقس: [Open-Meteo](https://open-meteo.com)
 - أوقات الصلاة: [Aladhan](https://aladhan.com) والحساب على الجهاز
-- الخلفيات: Unsplash (NEOM، هلا الغانم)
+- اللوحة اليومية: Unsplash (NEOM، هلا الغانم)
+- الخلفيات المتحركة: تُحمَّل من مجلد [`wallpapers`](wallpapers) في هذا المستودع
 - المنطقة الزمنية عبر الإنترنت: [time.now](https://time.now) (الفارق الحالي عن UTC)، مع [ipwho.is](https://ipwho.is) أو [ipapi.co](https://ipapi.co) كبديل
 
 لا يرتبط R1tec Launcher بأي من 365Scores أو Open-Meteo أو Aladhan.
