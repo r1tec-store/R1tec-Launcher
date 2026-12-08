@@ -47,7 +47,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - **Change a favorite:** hold OK on an app → *Move to favorites*; it replaces the last favorite, so the row always stays at 5. *Move app* reorders apps and carries them between the two rows (**Up/Down** between rows, arrows to place, OK to save); moving an app out of favorites brings the first app of the grid up, so the row never has fewer or more than 5.
 - Focused apps get a **gold ring** and zoom in, in both rows.
 - Top bar with quick actions: settings, Wi-Fi, **sources** (HDMI 1, 2, 3 listed first, then AV and the other inputs) and app update.
-- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces. Three fonts that cover Arabic and English: **Thmanyah** (default), **Tajawal** and **Almarai** (Settings → Appearance → Font). Starts in about 2 seconds.
+- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces. Two fonts that cover Arabic and English: **Tajawal** (default) and **Almarai** (Settings → Appearance → Font). Starts in about 2 seconds.
 
 #### Idle screen
 - After **15 seconds** without a button press, the apps and widgets fade out and only the **clock and date** stay over the wallpaper, in large **transparent glass** digits with the date on one line (weekday - Hijri date - Gregorian date), like a screensaver on the home screen. Any button brings everything back (that first press only wakes the screen).
@@ -57,7 +57,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - Video wallpapers such as Campfire, Ocean, Snowy forest fireplace, Beachfront resort, Winter cave and Red sky. They are **not bundled in the APK** (it stays small): the launcher lists them from this repository and downloads one only when you ask.
 - Settings → Appearance → Wallpaper shows a picture of each one with **Download / Apply / Delete** under it; the two built-in wallpapers (Dynamic sky, Daily) have **Apply**.
 - **Daily** plays one of the live wallpapers you downloaded, a different one each day (only downloaded ones). With none downloaded it shows a daily artwork.
-- **Sound:** wallpapers that have sound play it **quietly on the idle screen and the screensaver only**; the home screen with your apps stays silent. Choose Off / Low / Medium / High in Settings → Appearance → *Live wallpaper sound*.
+- **Sound:** wallpapers that have sound play it **quietly on the idle screen and the screensaver only**; the home screen with your apps stays silent. Sound is **off by default**; choose Off / Low / Medium / High in Settings → Appearance → *Live wallpaper sound*.
 
 ![Apps](docs/screenshots/02-apps.jpg)
 
@@ -99,7 +99,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 
 #### Settings
 - **General:** default Home screen, home setup guide, quick settings, screensaver, Backup / Restore of settings.
-- **Appearance:** wallpaper (Dynamic sky, Daily, or downloadable live wallpapers with Download / Apply / Delete), hide apps and widgets when idle (15 s / 30 s / 1 min / 5 min), what is shown when idle and on the screensaver (clock and date / clock only / date only / nothing), live wallpaper sound (Off / Low / Medium / High), font (Thmanyah / Tajawal / Almarai), theme, container opacity, corner radius, reset.
+- **Appearance:** wallpaper (Dynamic sky, Daily, or downloadable live wallpapers with Download / Apply / Delete), hide apps and widgets when idle (15 s / 30 s / 1 min / 5 min), what is shown when idle and on the screensaver (clock and date / clock only / date only / nothing), live wallpaper sound (Off / Low / Medium / High), font (Tajawal / Almarai), theme, container opacity, corner radius, reset.
 - **Language and time:** Arabic or English, 12/24-hour clock, and **Internet time** (on by default): the clock, date, prayer times and match times follow the time zone of your internet connection instead of the TV's clock setting. Turn it off to use the device clock.
 - **Applications:** hidden apps (show them again) and the device's app manager.
 - **Remote and Home:** **Set as default (once)** makes R1tec the default Home app with no PC and no launcher-manager app (it uses the TV's own debugging once; turn on USB debugging in Developer options first). It stays the default after a reboot and on the Home button, and the TV's launcher comes back by itself if you uninstall R1tec. Optional **Home redirect** (Accessibility, off by default) for Google TV devices where Home always opens the system launcher.
@@ -162,7 +162,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - **تغيير تطبيق في المفضلة:** اضغط مطولاً على OK فوق تطبيق ← *نقل إلى المفضلة*؛ يحلّ محل آخر تطبيق في المفضلة فيبقى الصف دائماً 5. و*نقل التطبيق* لإعادة الترتيب والنقل بين الصفين (**أعلى/أسفل** بين الصفين، والأسهم لتحديد المكان، وOK للحفظ)؛ عند إخراج تطبيق من المفضلة يصعد أول تطبيق من الشبكة مكانه، فلا يقل الصف ولا يزيد عن 5.
 - التطبيق المحدد يظهر بـ**إطار ذهبي** ويتكبّر، في الصفين معاً.
 - شريط علوي للوصول السريع: الإعدادات، والواي فاي، و**المصادر** (HDMI 1 و2 و3 أولاً، ثم AV وباقي المصادر)، وتحديث التطبيق.
-- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. ثلاثة خطوط تدعم العربية والإنجليزية: **ثمانية** (الافتراضي) و**تجوال** و**المراعي** (الإعدادات ← المظهر ← الخط). يقلع في حوالي ثانيتين.
+- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. خطان يدعمان العربية والإنجليزية: **تجوال** (الافتراضي) و**المراعي** (الإعدادات ← المظهر ← الخط). يقلع في حوالي ثانيتين.
 
 #### شاشة الخمول
 - بعد **15 ثانية** بدون ضغط أي زر، تختفي التطبيقات والويدجات وتبقى **الساعة والتاريخ** فقط فوق الخلفية، بأرقام كبيرة **زجاجية شفافة** والتاريخ في سطر واحد (اليوم - التاريخ الهجري - التاريخ الميلادي)، كشاشة توقف على الواجهة الرئيسية. أي زر يعيد كل شيء (الضغطة الأولى توقظ الشاشة فقط).
@@ -172,7 +172,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - خلفيات فيديو مثل نار المخيم، والمحيط، ومدفأة الغابة الثلجية، ومنتجع على الشاطئ، والكهف الشتوي، والسماء الحمراء. وهي **غير مدمجة في التطبيق** (فيبقى حجمه صغيراً): يعرضها اللانشر من هذا المستودع ولا يحمّل أي واحدة إلا عند طلبك.
 - الإعدادات ← المظهر ← الخلفية تعرض صورة كل خلفية مع أزرار **تحميل / تطبيق / حذف** تحتها، وللخلفيتين المدمجتين (السماء الديناميكية، التبديل اليومي) زر **تطبيق**.
 - **التبديل اليومي** يعرض إحدى الخلفيات المتحركة التي حمّلتها، واحدة مختلفة كل يوم (المحمّلة فقط). وإن لم تحمّل أي خلفية يعرض لوحة يومية.
-- **الصوت:** الخلفيات التي تحتوي على صوت تُشغّله **بصوت خافت في شاشة الخمول وشاشة التوقف فقط**، والواجهة الرئيسية مع التطبيقات تبقى صامتة. اختر إيقاف / منخفض / متوسط / مرتفع من الإعدادات ← المظهر ← *صوت الخلفية المتحركة*.
+- **الصوت:** الخلفيات التي تحتوي على صوت تُشغّله **بصوت خافت في شاشة الخمول وشاشة التوقف فقط**، والواجهة الرئيسية مع التطبيقات تبقى صامتة. الصوت **متوقف افتراضياً**؛ اختر إيقاف / منخفض / متوسط / مرتفع من الإعدادات ← المظهر ← *صوت الخلفية المتحركة*.
 
 #### ويدجت مباريات اليوم
 - قائمة حيّة بمباريات اليوم من **365Scores**: النتيجة، والدقيقة، والشوط، والجولة، والبطولة.
@@ -202,7 +202,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 
 #### الإعدادات
 - **عام:** الشاشة الرئيسية الافتراضية، ودليل الإعداد، والإعدادات السريعة، وشاشة التوقف، والنسخ الاحتياطي / الاستعادة.
-- **المظهر:** الخلفية (السماء الديناميكية، أو التبديل اليومي، أو خلفيات متحركة قابلة للتحميل مع تحميل / تطبيق / حذف)، وإخفاء التطبيقات والويدجات عند الخمول (15 ث / 30 ث / دقيقة / 5 دقائق)، وما يظهر أثناء الخمول وفي شاشة التوقف (الساعة والتاريخ / الساعة فقط / التاريخ فقط / لا شيء)، وصوت الخلفية المتحركة (إيقاف / منخفض / متوسط / مرتفع)، والخط (ثمانية / تجوال / المراعي)، والثيم، وشفافية الحاويات، وانحناء الزوايا، وإعادة الضبط.
+- **المظهر:** الخلفية (السماء الديناميكية، أو التبديل اليومي، أو خلفيات متحركة قابلة للتحميل مع تحميل / تطبيق / حذف)، وإخفاء التطبيقات والويدجات عند الخمول (15 ث / 30 ث / دقيقة / 5 دقائق)، وما يظهر أثناء الخمول وفي شاشة التوقف (الساعة والتاريخ / الساعة فقط / التاريخ فقط / لا شيء)، وصوت الخلفية المتحركة (إيقاف / منخفض / متوسط / مرتفع)، والخط (تجوال / المراعي)، والثيم، وشفافية الحاويات، وانحناء الزوايا، وإعادة الضبط.
 - **اللغة والتوقيت:** العربية أو الإنجليزية، ونظام 12 أو 24 ساعة، و**وقت الإنترنت** (مفعّل افتراضياً): الساعة والتاريخ وأوقات الصلاة ومواعيد المباريات تتبع المنطقة الزمنية لاتصال الإنترنت بدلاً من إعداد ساعة التلفاز. عطّله لاستعمال ساعة الجهاز.
 - **التطبيقات:** التطبيقات المخفية (إعادة إظهارها) وإدارة تطبيقات الجهاز.
 - **الريموت وHome:** **تعيين كلانشر افتراضي (مرة واحدة)** يجعل R1tec الشاشة الرئيسية الافتراضية دون كمبيوتر ودون تطبيق Launcher Manager (يستخدم تصحيح الأخطاء في التلفاز مرة واحدة؛ فعّل «تصحيح أخطاء USB» من خيارات المطوّر أولاً). يبقى افتراضياً بعد إعادة التشغيل وعند زر Home، ويعود لانشر التلفاز تلقائياً عند حذف R1tec. و**تحويل زر Home** الاختياري (إمكانية الوصول، غير مفعّل افتراضياً) لأجهزة Google TV التي يفتح فيها زر Home لانشر النظام دائماً.
