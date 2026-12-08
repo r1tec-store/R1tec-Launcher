@@ -44,13 +44,13 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - Large clock with the weekday and both the **Hijri and Gregorian** dates.
 - **Animated living sky** (sun, moon, stars and drifting clouds that follow the time of day), or **live video wallpapers** (see *Live wallpapers* below).
 - **Favorites row** of exactly **5 apps**, plus an **Applications** grid with **every installed app**, including phone apps that are not made for TV.
-- **Change a favorite:** hold OK on an app → *Move to favorites*; it replaces the last favorite, so the row always stays at 5. *Move app* reorders apps and carries them between the two rows (**Up/Down** between rows, arrows to place, OK to save).
+- **Change a favorite:** hold OK on an app → *Move to favorites*; it replaces the last favorite, so the row always stays at 5. *Move app* reorders apps and carries them between the two rows (**Up/Down** between rows, arrows to place, OK to save); moving an app out of favorites brings the first app of the grid up, so the row never has fewer or more than 5.
 - Focused apps get a **gold ring** and zoom in, in both rows.
 - Top bar with quick actions: settings, Wi-Fi, **sources** (HDMI 1, 2, 3 listed first, then AV and the other inputs) and app update.
-- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces. Starts in about 2 seconds.
+- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces. Three fonts that cover Arabic and English: **Thmanyah** (default), **Tajawal** and **Almarai** (Settings → Appearance → Font). Starts in about 2 seconds.
 
 #### Idle screen
-- After **15 seconds** without a button press, the apps and widgets fade out and only the **clock, date and wallpaper** stay, like a screensaver on the home screen. Any button brings everything back (that first press only wakes the screen).
+- After **15 seconds** without a button press, the apps and widgets fade out and only the **clock and date** stay over the wallpaper, in large **transparent glass** digits with the date on one line (weekday - Hijri date - Gregorian date), like a screensaver on the home screen. Any button brings everything back (that first press only wakes the screen).
 - Choose the delay (15 s, 30 s, 1 min or 5 min) and what stays visible (clock and date, clock only, date only, or nothing) in Settings → Appearance.
 
 #### Live wallpapers
@@ -82,6 +82,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 #### Prayer times
 - Five daily prayers plus sunrise, with the next prayer highlighted.
 - Calculation methods per country, including Morocco, Saudi Arabia, Algeria, Tunisia, Egypt, Jordan, Kuwait, Palestine and more.
+- Prayer times and adhan only (no personal alarms).
 - **Adhan** with several reciters or your own audio file, adjustable volume, and reminders before each prayer.
 - City search, or location by GPS or network. Selecting the widget before a city is set opens the city picker.
 
@@ -98,12 +99,12 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 
 #### Settings
 - **General:** default Home screen, home setup guide, quick settings, screensaver, Backup / Restore of settings.
-- **Appearance:** wallpaper (Dynamic sky, Daily, or downloadable live wallpapers with Download / Apply / Delete), hide apps and widgets when idle (15 s / 30 s / 1 min / 5 min), what is shown when idle and on the screensaver (clock and date / clock only / date only / nothing), live wallpaper sound (Off / Low / Medium / High), theme, container opacity, corner radius, reset.
+- **Appearance:** wallpaper (Dynamic sky, Daily, or downloadable live wallpapers with Download / Apply / Delete), hide apps and widgets when idle (15 s / 30 s / 1 min / 5 min), what is shown when idle and on the screensaver (clock and date / clock only / date only / nothing), live wallpaper sound (Off / Low / Medium / High), font (Thmanyah / Tajawal / Almarai), theme, container opacity, corner radius, reset.
 - **Language and time:** Arabic or English, 12/24-hour clock, and **Internet time** (on by default): the clock, date, prayer times and match times follow the time zone of your internet connection instead of the TV's clock setting. Turn it off to use the device clock.
 - **Applications:** hidden apps (show them again) and the device's app manager.
 - **Remote and Home:** **Set as default (once)** makes R1tec the default Home app with no PC and no launcher-manager app (it uses the TV's own debugging once; turn on USB debugging in Developer options first). It stays the default after a reboot and on the Home button, and the TV's launcher comes back by itself if you uninstall R1tec. Optional **Home redirect** (Accessibility, off by default) for Google TV devices where Home always opens the system launcher.
 - **Widgets:** one-click On/Off switch for each widget (weather, prayer, matches) independently, plus each widget's own settings.
-- **Screensaver** (Android "Daydream", shown as *R1tec — شاشة التوقف*): no widgets, only the clock and/or date (same choice as the idle screen), over your live wallpaper with its sound, or over the animated sky.
+- **Screensaver** (Android "Daydream", shown as *R1tec — شاشة التوقف*): no widgets, only the glass clock and/or date (same choice as the idle screen), over your live wallpaper with its sound, or over the animated sky.
 - **Backup / Restore:** back up and restore all launcher and widget settings.
 
 | Quick menu | General | Widgets |
@@ -158,13 +159,13 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - ساعة كبيرة مع اليوم والتاريخ **الهجري والميلادي**.
 - **سماء حيّة متحركة** (شمس وقمر ونجوم وسحب تتغير حسب الوقت)، أو **خلفيات فيديو متحركة** (انظر *الخلفيات المتحركة* أدناه).
 - **صف المفضلة** بـ**5 تطبيقات** بالضبط، وشبكة **التطبيقات** بـ**كل التطبيقات المثبتة**، بما فيها تطبيقات الهاتف غير المخصّصة للتلفاز.
-- **تغيير تطبيق في المفضلة:** اضغط مطولاً على OK فوق تطبيق ← *نقل إلى المفضلة*؛ يحلّ محل آخر تطبيق في المفضلة فيبقى الصف دائماً 5. و*نقل التطبيق* لإعادة الترتيب والنقل بين الصفين (**أعلى/أسفل** بين الصفين، والأسهم لتحديد المكان، وOK للحفظ).
+- **تغيير تطبيق في المفضلة:** اضغط مطولاً على OK فوق تطبيق ← *نقل إلى المفضلة*؛ يحلّ محل آخر تطبيق في المفضلة فيبقى الصف دائماً 5. و*نقل التطبيق* لإعادة الترتيب والنقل بين الصفين (**أعلى/أسفل** بين الصفين، والأسهم لتحديد المكان، وOK للحفظ)؛ عند إخراج تطبيق من المفضلة يصعد أول تطبيق من الشبكة مكانه، فلا يقل الصف ولا يزيد عن 5.
 - التطبيق المحدد يظهر بـ**إطار ذهبي** ويتكبّر، في الصفين معاً.
 - شريط علوي للوصول السريع: الإعدادات، والواي فاي، و**المصادر** (HDMI 1 و2 و3 أولاً، ثم AV وباقي المصادر)، وتحديث التطبيق.
-- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. يقلع في حوالي ثانيتين.
+- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. ثلاثة خطوط تدعم العربية والإنجليزية: **ثمانية** (الافتراضي) و**تجوال** و**المراعي** (الإعدادات ← المظهر ← الخط). يقلع في حوالي ثانيتين.
 
 #### شاشة الخمول
-- بعد **15 ثانية** بدون ضغط أي زر، تختفي التطبيقات والويدجات وتبقى **الساعة والتاريخ والخلفية** فقط، كشاشة توقف على الواجهة الرئيسية. أي زر يعيد كل شيء (الضغطة الأولى توقظ الشاشة فقط).
+- بعد **15 ثانية** بدون ضغط أي زر، تختفي التطبيقات والويدجات وتبقى **الساعة والتاريخ** فقط فوق الخلفية، بأرقام كبيرة **زجاجية شفافة** والتاريخ في سطر واحد (اليوم - التاريخ الهجري - التاريخ الميلادي)، كشاشة توقف على الواجهة الرئيسية. أي زر يعيد كل شيء (الضغطة الأولى توقظ الشاشة فقط).
 - اختر المدة (15 ثانية، 30 ثانية، دقيقة أو 5 دقائق) وما يبقى ظاهراً (الساعة والتاريخ، الساعة فقط، التاريخ فقط، أو لا شيء) من الإعدادات ← المظهر.
 
 #### الخلفيات المتحركة
@@ -186,6 +187,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 #### أوقات الصلاة
 - الصلوات الخمس والشروق، مع إبراز الصلاة القادمة.
 - طرق حساب حسب البلد، منها المغرب والسعودية والجزائر وتونس ومصر والأردن والكويت وفلسطين وغيرها.
+- أوقات الصلاة والأذان فقط (بدون منبهات شخصية).
 - **الأذان** بعدة أصوات أو بملف صوتي خاص، مع التحكم في مستوى الصوت، وتذكير قبل كل صلاة.
 - البحث عن المدينة، أو تحديد الموقع عبر GPS أو الشبكة. الضغط على الويدجت قبل تحديد المدينة يفتح إعداد المدينة مباشرة.
 
@@ -200,12 +202,12 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 
 #### الإعدادات
 - **عام:** الشاشة الرئيسية الافتراضية، ودليل الإعداد، والإعدادات السريعة، وشاشة التوقف، والنسخ الاحتياطي / الاستعادة.
-- **المظهر:** الخلفية (السماء الديناميكية، أو التبديل اليومي، أو خلفيات متحركة قابلة للتحميل مع تحميل / تطبيق / حذف)، وإخفاء التطبيقات والويدجات عند الخمول (15 ث / 30 ث / دقيقة / 5 دقائق)، وما يظهر أثناء الخمول وفي شاشة التوقف (الساعة والتاريخ / الساعة فقط / التاريخ فقط / لا شيء)، وصوت الخلفية المتحركة (إيقاف / منخفض / متوسط / مرتفع)، والثيم، وشفافية الحاويات، وانحناء الزوايا، وإعادة الضبط.
+- **المظهر:** الخلفية (السماء الديناميكية، أو التبديل اليومي، أو خلفيات متحركة قابلة للتحميل مع تحميل / تطبيق / حذف)، وإخفاء التطبيقات والويدجات عند الخمول (15 ث / 30 ث / دقيقة / 5 دقائق)، وما يظهر أثناء الخمول وفي شاشة التوقف (الساعة والتاريخ / الساعة فقط / التاريخ فقط / لا شيء)، وصوت الخلفية المتحركة (إيقاف / منخفض / متوسط / مرتفع)، والخط (ثمانية / تجوال / المراعي)، والثيم، وشفافية الحاويات، وانحناء الزوايا، وإعادة الضبط.
 - **اللغة والتوقيت:** العربية أو الإنجليزية، ونظام 12 أو 24 ساعة، و**وقت الإنترنت** (مفعّل افتراضياً): الساعة والتاريخ وأوقات الصلاة ومواعيد المباريات تتبع المنطقة الزمنية لاتصال الإنترنت بدلاً من إعداد ساعة التلفاز. عطّله لاستعمال ساعة الجهاز.
 - **التطبيقات:** التطبيقات المخفية (إعادة إظهارها) وإدارة تطبيقات الجهاز.
 - **الريموت وHome:** **تعيين كلانشر افتراضي (مرة واحدة)** يجعل R1tec الشاشة الرئيسية الافتراضية دون كمبيوتر ودون تطبيق Launcher Manager (يستخدم تصحيح الأخطاء في التلفاز مرة واحدة؛ فعّل «تصحيح أخطاء USB» من خيارات المطوّر أولاً). يبقى افتراضياً بعد إعادة التشغيل وعند زر Home، ويعود لانشر التلفاز تلقائياً عند حذف R1tec. و**تحويل زر Home** الاختياري (إمكانية الوصول، غير مفعّل افتراضياً) لأجهزة Google TV التي يفتح فيها زر Home لانشر النظام دائماً.
 - **الويدجات:** مفتاح تفعيل/تعطيل بضغطة واحدة لكل ويدجت على حدة (الطقس، الصلاة، المباريات)، ولكل منها إعداداته.
-- **شاشة التوقف** (Daydream، تظهر باسم *R1tec — شاشة التوقف*): بدون ويدجات، الساعة و/أو التاريخ فقط (نفس اختيار شاشة الخمول)، فوق خلفيتك المتحركة مع صوتها، أو فوق السماء المتحركة.
+- **شاشة التوقف** (Daydream، تظهر باسم *R1tec — شاشة التوقف*): بدون ويدجات، الساعة الزجاجية و/أو التاريخ فقط (نفس اختيار شاشة الخمول)، فوق خلفيتك المتحركة مع صوتها، أو فوق السماء المتحركة.
 - **النسخ الاحتياطي / الاستعادة:** حفظ واستعادة كل إعدادات اللانشر والويدجات.
 
 ### الأذونات
