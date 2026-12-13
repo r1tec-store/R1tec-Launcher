@@ -54,7 +54,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - Choose the delay (15 s, 30 s, 1 min or 5 min) and what stays visible (clock and date, clock only, date only, or nothing) in Settings → Appearance.
 
 #### Live wallpapers
-- Video wallpapers such as Campfire, Ocean, Snowy forest fireplace, Beachfront resort, Winter cave and Red sky. They are **not bundled in the APK** (it stays small): the launcher lists them from this repository and downloads one only when you ask.
+- Video wallpapers such as Rainy forest porch, Fireplace in the rain, Beach cave, Palm trees at sunset, Campfire and Snowy forest fireplace. They are **not bundled in the APK** (it stays small): the launcher lists them from this repository and downloads one only when you ask.
 - Settings → Appearance → Wallpaper shows a picture of each one with **Download / Apply / Delete** under it; the two built-in wallpapers (Dynamic sky, Daily) have **Apply**.
 - **Daily** plays one of the live wallpapers you downloaded, a different one each day (only downloaded ones). With none downloaded it shows a daily artwork.
 - **Sound:** wallpapers that have sound play it **quietly on the idle screen and the screensaver only**; the home screen with your apps stays silent. Sound is **off by default**; choose Off / Low / Medium / High in Settings → Appearance → *Live wallpaper sound*.
@@ -169,7 +169,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - اختر المدة (15 ثانية، 30 ثانية، دقيقة أو 5 دقائق) وما يبقى ظاهراً (الساعة والتاريخ، الساعة فقط، التاريخ فقط، أو لا شيء) من الإعدادات ← المظهر.
 
 #### الخلفيات المتحركة
-- خلفيات فيديو مثل نار المخيم، والمحيط، ومدفأة الغابة الثلجية، ومنتجع على الشاطئ، والكهف الشتوي، والسماء الحمراء. وهي **غير مدمجة في التطبيق** (فيبقى حجمه صغيراً): يعرضها اللانشر من هذا المستودع ولا يحمّل أي واحدة إلا عند طلبك.
+- خلفيات فيديو مثل مطر على شرفة الغابة، ومدفأة تحت المطر، وكهف الشاطئ، ونخيل وقت الغروب، ونار المخيم، ومدفأة الغابة الثلجية. وهي **غير مدمجة في التطبيق** (فيبقى حجمه صغيراً): يعرضها اللانشر من هذا المستودع ولا يحمّل أي واحدة إلا عند طلبك.
 - الإعدادات ← المظهر ← الخلفية تعرض صورة كل خلفية مع أزرار **تحميل / تطبيق / حذف** تحتها، وللخلفيتين المدمجتين (السماء الديناميكية، التبديل اليومي) زر **تطبيق**.
 - **التبديل اليومي** يعرض إحدى الخلفيات المتحركة التي حمّلتها، واحدة مختلفة كل يوم (المحمّلة فقط). وإن لم تحمّل أي خلفية يعرض لوحة يومية.
 - **الصوت:** الخلفيات التي تحتوي على صوت تُشغّله **بصوت خافت في شاشة الخمول وشاشة التوقف فقط**، والواجهة الرئيسية مع التطبيقات تبقى صامتة. الصوت **متوقف افتراضياً**؛ اختر إيقاف / منخفض / متوسط / مرتفع من الإعدادات ← المظهر ← *صوت الخلفية المتحركة*.

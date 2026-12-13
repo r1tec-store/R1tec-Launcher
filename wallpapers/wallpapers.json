@@ -2,6 +2,56 @@
   "version": 2,
   "items": [
     {
+      "id": "rainy-porch",
+      "name_ar": "مطر على شرفة الغابة",
+      "name_en": "Rainy forest porch",
+      "video": "rainy-porch.mp4",
+      "thumb": "rainy-porch.jpg",
+      "size": 29823358,
+      "seconds": 38,
+      "sound": true
+    },
+    {
+      "id": "rainy-lake-fire",
+      "name_ar": "نار على بحيرة ممطرة",
+      "name_en": "Lake fire pit in the rain",
+      "video": "rainy-lake-fire.mp4",
+      "thumb": "rainy-lake-fire.jpg",
+      "size": 10416323,
+      "seconds": 24,
+      "sound": true
+    },
+    {
+      "id": "rainy-fireplace",
+      "name_ar": "مدفأة تحت المطر",
+      "name_en": "Fireplace in the rain",
+      "video": "rainy-fireplace.mp4",
+      "thumb": "rainy-fireplace.jpg",
+      "size": 12459061,
+      "seconds": 30,
+      "sound": true
+    },
+    {
+      "id": "beach-cave",
+      "name_ar": "كهف الشاطئ",
+      "name_en": "Beach cave",
+      "video": "beach-cave.mp4",
+      "thumb": "beach-cave.jpg",
+      "size": 26434632,
+      "seconds": 24,
+      "sound": true
+    },
+    {
+      "id": "palm-sunset",
+      "name_ar": "نخيل وقت الغروب",
+      "name_en": "Palm trees at sunset",
+      "video": "palm-sunset.mp4",
+      "thumb": "palm-sunset.jpg",
+      "size": 45485551,
+      "seconds": 72,
+      "sound": true
+    },
+    {
       "id": "campfire",
       "name_ar": "نار المخيم",
       "name_en": "Campfire",
@@ -9,16 +59,6 @@
       "thumb": "campfire.jpg",
       "size": 30037995,
       "seconds": 35,
-      "sound": true
-    },
-    {
-      "id": "ocean",
-      "name_ar": "المحيط",
-      "name_en": "Ocean",
-      "video": "ocean.mp4",
-      "thumb": "ocean.jpg",
-      "size": 35143338,
-      "seconds": 30,
       "sound": true
     },
     {
@@ -30,25 +70,6 @@
       "size": 30935763,
       "seconds": 40,
       "sound": true
-    },
-    {
-      "id": "beach-resort",
-      "name_ar": "منتجع على الشاطئ",
-      "name_en": "Beachfront resort",
-      "video": "beach-resort.mp4",
-      "thumb": "beach-resort.jpg",
-      "size": 21404710,
-      "seconds": 35,
-      "sound": true
-    },
-    {
-      "id": "sky-timelapse",
-      "name_ar": "سماء متحركة",
-      "name_en": "Sky timelapse",
-      "video": "sky-timelapse.mp4",
-      "thumb": "sky-timelapse.jpg",
-      "size": 58294705,
-      "seconds": 64
     },
     {
       "id": "cozy-fireplace",
@@ -76,15 +97,6 @@
       "thumb": "autumn-river.jpg",
       "size": 17849570,
       "seconds": 35
-    },
-    {
-      "id": "red-sky",
-      "name_ar": "سماء حمراء",
-      "name_en": "Red sky",
-      "video": "red-sky.mp4",
-      "thumb": "red-sky.jpg",
-      "size": 6229050,
-      "seconds": 29
     },
     {
       "id": "frosty-plant",
