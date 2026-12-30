@@ -47,7 +47,6 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - **Change a favorite:** hold OK on an app → *Move to favorites*; it replaces the last favorite, so the row always stays at 5. *Move app* reorders apps and carries them between the two rows (**Up/Down** between rows, arrows to place, OK to save); moving an app out of favorites brings the first app of the grid up, so the row never has fewer or more than 5.
 - Focused apps get a **gold ring** and zoom in, in both rows; the prayer and weather widgets and the match cards get the same gold ring.
 - Top bar with quick actions: settings, Wi-Fi, **sources** (HDMI 1, 2, 3 listed first, then AV and the other inputs) and widget refresh.
-- **Continue:** a top-bar button with the last app you opened from the launcher (for example *Continue: YouTube*) reopens it in one press.
 - **Update x.y.z:** when a new version is published, a button appears in the top bar to install it.
 - Fully navigable with the TV remote (Up/Down/Left/Right go to the nearest widget, match card or top-bar button), with **Arabic (RTL) and English** interfaces. Two fonts that cover Arabic and English: **Tajawal** (default) and **Almarai** (Settings → Appearance → Font). Starts in about 2 seconds.
 
@@ -164,7 +163,6 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - **تغيير تطبيق في المفضلة:** اضغط مطولاً على OK فوق تطبيق ← *نقل إلى المفضلة*؛ يحلّ محل آخر تطبيق في المفضلة فيبقى الصف دائماً 5. و*نقل التطبيق* لإعادة الترتيب والنقل بين الصفين (**أعلى/أسفل** بين الصفين، والأسهم لتحديد المكان، وOK للحفظ)؛ عند إخراج تطبيق من المفضلة يصعد أول تطبيق من الشبكة مكانه، فلا يقل الصف ولا يزيد عن 5.
 - التطبيق المحدد يظهر بـ**إطار ذهبي** ويتكبّر، في الصفين معاً؛ وويدجت الصلاة والطقس وبطاقات المباريات تظهر بنفس الإطار الذهبي.
 - شريط علوي للوصول السريع: الإعدادات، والواي فاي، و**المصادر** (HDMI 1 و2 و3 أولاً، ثم AV وباقي المصادر)، وتحديث الويدجات.
-- **متابعة:** زر في الشريط العلوي بآخر تطبيق فتحته من اللانشر (مثلاً *متابعة: YouTube*) يعيد فتحه بضغطة واحدة.
 - **تحديث x.y.z:** عند نشر إصدار جديد يظهر زر في الشريط العلوي لتثبيته.
 - تنقل كامل بالريموت (الأسهم تنتقل إلى أقرب ويدجت أو بطاقة مباراة أو زر في الشريط العلوي)، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. خطان يدعمان العربية والإنجليزية: **تجوال** (الافتراضي) و**المراعي** (الإعدادات ← المظهر ← الخط). يقلع في حوالي ثانيتين.
 
