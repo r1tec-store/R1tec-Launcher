@@ -45,12 +45,14 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 - **Animated living sky** (sun, moon, stars and drifting clouds that follow the time of day), or **live video wallpapers** (see *Live wallpapers* below).
 - **Favorites row** of exactly **5 apps**, plus an **Applications** grid with **every installed app**, including phone apps that are not made for TV.
 - **Change a favorite:** hold OK on an app → *Move to favorites*; it replaces the last favorite, so the row always stays at 5. *Move app* reorders apps and carries them between the two rows (**Up/Down** between rows, arrows to place, OK to save); moving an app out of favorites brings the first app of the grid up, so the row never has fewer or more than 5.
-- Focused apps get a **gold ring** and zoom in, in both rows.
-- Top bar with quick actions: settings, Wi-Fi, **sources** (HDMI 1, 2, 3 listed first, then AV and the other inputs) and app update.
-- Fully navigable with the TV remote, with **Arabic (RTL) and English** interfaces. Two fonts that cover Arabic and English: **Tajawal** (default) and **Almarai** (Settings → Appearance → Font). Starts in about 2 seconds.
+- Focused apps get a **gold ring** and zoom in, in both rows; the prayer and weather widgets and the match cards get the same gold ring.
+- Top bar with quick actions: settings, Wi-Fi, **sources** (HDMI 1, 2, 3 listed first, then AV and the other inputs) and widget refresh.
+- **Continue:** a top-bar button with the last app you opened from the launcher (for example *Continue: YouTube*) reopens it in one press.
+- **Update x.y.z:** when a new version is published, a button appears in the top bar to install it.
+- Fully navigable with the TV remote (Up/Down/Left/Right go to the nearest widget, match card or top-bar button), with **Arabic (RTL) and English** interfaces. Two fonts that cover Arabic and English: **Tajawal** (default) and **Almarai** (Settings → Appearance → Font). Starts in about 2 seconds.
 
 #### Idle screen
-- After **15 seconds** without a button press, the apps and widgets fade out and only the **clock and date** stay over the wallpaper, in large **transparent glass** digits with the date on one line (weekday - Hijri date - Gregorian date), like a screensaver on the home screen. Any button brings everything back (that first press only wakes the screen).
+- After **15 seconds** without a button press, the apps and widgets fade out and only the **clock and date** stay over the wallpaper, in large **transparent glass** digits with the date on one line (weekday - Hijri date - Gregorian date), like a screensaver on the home screen. Any button brings everything back; within 5 seconds of the clock appearing, that press also does its action, after that it only wakes the screen.
 - Choose the delay (15 s, 30 s, 1 min or 5 min) and what stays visible (clock and date, clock only, date only, or nothing) in Settings → Appearance.
 
 #### Live wallpapers
@@ -62,7 +64,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 ![Apps](docs/screenshots/02-apps.jpg)
 
 #### Today's matches widget
-- Live list of today's football matches from **365Scores**: score, minute, half, round and competition.
+- Live list of today's football matches from **365Scores**: score, minute, half, round and competition. Matches in progress get a red **LIVE** tag.
 - Keeps refreshing in the background while another app is open, and updates the moment you return home (no waiting).
 - **Finished matches stay** in today's strip, after the live and upcoming games.
 - Follow **teams**, from clubs in 40+ leagues to **all national teams** (216 teams, including Morocco, Algeria, Saudi Arabia, Egypt, France and Brazil).
@@ -94,7 +96,7 @@ R1tec Launcher replaces the default Android TV home screen with a clean, remote-
 
 #### Updates
 - **About → Check for updates** reads the latest release on this GitHub repository, shows its notes, then downloads and installs it.
-- The home screen also checks in the background (at most once an hour) and announces a new version as soon as it is published.
+- The home screen also checks in the background (at most once an hour), announces a new version as soon as it is published and shows an **Update** button in the top bar.
 - Downloads are HTTPS-only from GitHub, and the APK must be R1tec Launcher, newer than the installed version and **signed with the same key** before it is installed. Android asks once to allow R1tec to install updates.
 
 #### Settings
@@ -160,12 +162,14 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - **سماء حيّة متحركة** (شمس وقمر ونجوم وسحب تتغير حسب الوقت)، أو **خلفيات فيديو متحركة** (انظر *الخلفيات المتحركة* أدناه).
 - **صف المفضلة** بـ**5 تطبيقات** بالضبط، وشبكة **التطبيقات** بـ**كل التطبيقات المثبتة**، بما فيها تطبيقات الهاتف غير المخصّصة للتلفاز.
 - **تغيير تطبيق في المفضلة:** اضغط مطولاً على OK فوق تطبيق ← *نقل إلى المفضلة*؛ يحلّ محل آخر تطبيق في المفضلة فيبقى الصف دائماً 5. و*نقل التطبيق* لإعادة الترتيب والنقل بين الصفين (**أعلى/أسفل** بين الصفين، والأسهم لتحديد المكان، وOK للحفظ)؛ عند إخراج تطبيق من المفضلة يصعد أول تطبيق من الشبكة مكانه، فلا يقل الصف ولا يزيد عن 5.
-- التطبيق المحدد يظهر بـ**إطار ذهبي** ويتكبّر، في الصفين معاً.
-- شريط علوي للوصول السريع: الإعدادات، والواي فاي، و**المصادر** (HDMI 1 و2 و3 أولاً، ثم AV وباقي المصادر)، وتحديث التطبيق.
-- تنقل كامل بالريموت، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. خطان يدعمان العربية والإنجليزية: **تجوال** (الافتراضي) و**المراعي** (الإعدادات ← المظهر ← الخط). يقلع في حوالي ثانيتين.
+- التطبيق المحدد يظهر بـ**إطار ذهبي** ويتكبّر، في الصفين معاً؛ وويدجت الصلاة والطقس وبطاقات المباريات تظهر بنفس الإطار الذهبي.
+- شريط علوي للوصول السريع: الإعدادات، والواي فاي، و**المصادر** (HDMI 1 و2 و3 أولاً، ثم AV وباقي المصادر)، وتحديث الويدجات.
+- **متابعة:** زر في الشريط العلوي بآخر تطبيق فتحته من اللانشر (مثلاً *متابعة: YouTube*) يعيد فتحه بضغطة واحدة.
+- **تحديث x.y.z:** عند نشر إصدار جديد يظهر زر في الشريط العلوي لتثبيته.
+- تنقل كامل بالريموت (الأسهم تنتقل إلى أقرب ويدجت أو بطاقة مباراة أو زر في الشريط العلوي)، وواجهة **بالعربية (من اليمين لليسار) وبالإنجليزية**. خطان يدعمان العربية والإنجليزية: **تجوال** (الافتراضي) و**المراعي** (الإعدادات ← المظهر ← الخط). يقلع في حوالي ثانيتين.
 
 #### شاشة الخمول
-- بعد **15 ثانية** بدون ضغط أي زر، تختفي التطبيقات والويدجات وتبقى **الساعة والتاريخ** فقط فوق الخلفية، بأرقام كبيرة **زجاجية شفافة** والتاريخ في سطر واحد (اليوم - التاريخ الهجري - التاريخ الميلادي)، كشاشة توقف على الواجهة الرئيسية. أي زر يعيد كل شيء (الضغطة الأولى توقظ الشاشة فقط).
+- بعد **15 ثانية** بدون ضغط أي زر، تختفي التطبيقات والويدجات وتبقى **الساعة والتاريخ** فقط فوق الخلفية، بأرقام كبيرة **زجاجية شفافة** والتاريخ في سطر واحد (اليوم - التاريخ الهجري - التاريخ الميلادي)، كشاشة توقف على الواجهة الرئيسية. أي زر يعيد كل شيء؛ خلال 5 ثوانٍ من ظهور الساعة تنفّذ الضغطة عملها أيضاً، وبعدها توقظ الشاشة فقط.
 - اختر المدة (15 ثانية، 30 ثانية، دقيقة أو 5 دقائق) وما يبقى ظاهراً (الساعة والتاريخ، الساعة فقط، التاريخ فقط، أو لا شيء) من الإعدادات ← المظهر.
 
 #### الخلفيات المتحركة
@@ -175,7 +179,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 - **الصوت:** الخلفيات التي تحتوي على صوت تُشغّله **بصوت خافت في شاشة الخمول وشاشة التوقف فقط**، والواجهة الرئيسية مع التطبيقات تبقى صامتة. الصوت **متوقف افتراضياً**؛ اختر إيقاف / منخفض / متوسط / مرتفع من الإعدادات ← المظهر ← *صوت الخلفية المتحركة*.
 
 #### ويدجت مباريات اليوم
-- قائمة حيّة بمباريات اليوم من **365Scores**: النتيجة، والدقيقة، والشوط، والجولة، والبطولة.
+- قائمة حيّة بمباريات اليوم من **365Scores**: النتيجة، والدقيقة، والشوط، والجولة، والبطولة. المباريات الجارية تحمل علامة حمراء **مباشر**.
 - تستمر في التحديث في الخلفية أثناء فتح تطبيق آخر، وتتحدّث فور العودة إلى الرئيسية دون انتظار.
 - **المباريات المنتهية تبقى** في شريط مباريات اليوم، بعد المباريات المباشرة والقادمة.
 - متابعة **الفرق**: أندية من أكثر من 40 دوري، و**كل المنتخبات الوطنية** (216 منتخباً، منها المغرب والجزائر والسعودية ومصر وفرنسا والبرازيل).
@@ -197,7 +201,7 @@ R1tec Launcher is not affiliated with 365Scores, Open-Meteo or Aladhan.
 
 #### التحديثات
 - **حول البرنامج ← التحقق من التحديثات** يقرأ آخر إصدار في هذا المستودع على GitHub، ويعرض ملاحظاته، ثم ينزّله ويثبّته.
-- تتحقق الشاشة الرئيسية أيضاً في الخلفية (مرة في الساعة على الأكثر)، وتنبّهك إلى الإصدار الجديد فور نشره.
+- تتحقق الشاشة الرئيسية أيضاً في الخلفية (مرة في الساعة على الأكثر)، وتنبّهك إلى الإصدار الجديد فور نشره وتعرض زر **تحديث** في الشريط العلوي.
 - التنزيل عبر HTTPS من GitHub فقط، ولا يُثبَّت الملف إلا إذا كان R1tec Launcher، وأحدث من الإصدار المثبت، و**موقّعاً بنفس المفتاح**. يطلب Android مرة واحدة السماح لـ R1tec بتثبيت التحديثات.
 
 #### الإعدادات
